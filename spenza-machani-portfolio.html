@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spenza Machani | Teacher, ICT Specialist and Sports Coach</title>
+<meta name="description" content="Portfolio of Spenza Machani, a Biology and Agriculture teacher, ICT specialist and handball coach in Kenya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F8F7; --ink:#12302E; --muted:#4B6663; --green:#0F766E;
+  --sun:#F59E0B; --line:#CFE0DD; --band:#0B3B38; --surface:#E3EEEC;
+  --head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#0F1913;--ink:#E8EFE6;--muted:#A3B3A8;--green:#79C78F;--on-green:#0F1913;--line:#26362B;--band:#16291D;--surface:#172419}
+}
+:root[data-theme="dark"]{--paper:#0F1913;--ink:#E8EFE6;--muted:#A3B3A8;--green:#79C78F;--on-green:#0F1913;--line:#26362B;--band:#16291D;--surface:#172419}
+ html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+h1,h2,h3{font-family:var(--head);line-height:1.08;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.25rem;padding-bottom:1.25rem;flex-wrap:wrap}
+.mark{font:800 1.15rem var(--head);text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:6px}
+
+.hero{padding:clamp(2rem,6vw,4.5rem) 0 clamp(2.5rem,6vw,4rem)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.hero h1{font-size:clamp(2.9rem,8vw,5.6rem);font-weight:800;letter-spacing:-.035em}
+.hero .role{font:600 clamp(1.15rem,2.4vw,1.45rem)/1.35 var(--head);color:var(--green);margin:1.25rem 0 1rem;max-width:26ch}
+.hero .lead{color:var(--muted);font-size:1.12rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.75rem}
+.btn{display:inline-block;padding:.85rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--green)}
+.btn.primary{background:var(--green);color:var(--on-green)}
+.btn.ghost{color:var(--green)}
+.btn:hover{background:var(--sun);border-color:var(--sun);color:#16241B}
+
+.portrait{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:4/5}
+.portrait::before{content:"";position:absolute;inset:0;transform:translate(18px,18px);background:var(--sun);border-radius:999px 999px 28px 28px}
+.frame{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;background:var(--green);display:grid;place-items:center}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.frame .initials{font:800 5.5rem var(--head);color:var(--on-green);letter-spacing:-.04em}
+
+.facts{border-block:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.fact{padding:1.4rem 1.25rem;border-left:1px solid var(--line)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font:700 1.15rem/1.3 var(--head)}
+.fact span{color:var(--muted);font-size:.97rem}
+
+section{padding:clamp(3rem,7vw,5.5rem) 0}
+.split{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(1.5rem,5vw,4rem)}
+
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:1.5rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.row p{margin:0;color:var(--muted)}
+
+.timeline{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:3px solid var(--sun)}
+.timeline li{position:relative;padding-bottom:2.25rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:calc(-1.6rem - 9px);top:.45rem;width:15px;height:15px;border-radius:50%;background:var(--paper);border:3px solid var(--green)}
+.when{font-weight:600;color:var(--green);margin:.2rem 0 .6rem}
+.timeline ul{margin:0;padding-left:1.1rem;color:var(--muted)}
+.timeline ul li{padding:0 0 .3rem;border:0}
+.timeline ul li::before{display:none}
+
+.alt{background:var(--surface)}
+dl{margin:0}
+.skill{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:1.5rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.skill:first-child{border-top:1px solid var(--line)}
+dt{font-weight:600}
+dd{margin:0;color:var(--muted)}
+.edu .skill dd b{color:var(--ink);font-weight:600}
+
+.cert{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.25rem}
+.cert span{padding:.55rem 1rem;border-radius:999px;border:2px solid var(--green);font-weight:500}
+
+.contact{background:var(--band);color:var(--band-ink)}
+.contact h2{max-width:20ch;color:var(--sun)}
+.contact p{color:#C4D3C6}
+.contact .btn{border-color:var(--sun);color:var(--band-ink)}
+.contact .btn.primary{background:var(--sun);color:#16241B}
+.contact .btn:hover{background:#fff;border-color:#fff;color:#16241B}
+footer{padding:1.6rem 0;color:var(--muted);font-size:.93rem}
+
+@media (max-width:760px){
+  .hero .wrap,.split,.row,.skill{grid-template-columns:1fr}
+  .hero .wrap{gap:3rem}
+  .portrait{width:min(78%,320px);margin-right:18px}
+  .facts .wrap{grid-template-columns:1fr}
+  .fact{border-left:0;border-top:1px solid var(--line);padding-left:0}
+  .fact:first-child{border-top:0}
+  .row,.skill{gap:.4rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top">Spenza Machani</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Spenza Machani</h1>
+        <p class="role">Biology and Agriculture teacher, ICT specialist and sports coach</p>
+        <p class="lead">I teach in the classroom, in the computer lab and on the field. I use technology to make learning clearer, and sport to build discipline, teamwork and leadership in learners.</p>
+        <div class="btns">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="#experience">See my experience</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="frame">
+          <img id="photo" alt="Portrait of Spenza Machani" hidden>
+          <span class="initials" id="initials" aria-hidden="true">SM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap">
+      <div class="fact"><b>Two years of teaching</b><span>Luora Secondary School</span></div>
+      <div class="fact"><b>B.Ed Science with IT</b><span>Tom Mboya University, 2025</span></div>
+      <div class="fact"><b>Handball and volleyball coach</b><span>Certified in volleyball coaching</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap split">
+      <h2>About me</h2>
+      <div>
+        <p>I am a dedicated and hardworking educator with a Bachelor of Education Science with IT, specialising in Biology and Agriculture. For two years I have taught Biology, Agriculture, Computer Studies and ICT at Luora Secondary School.</p>
+        <p>I write Python, build simple web pages with HTML and CSS, and I am comfortable with Zeraki, the CBA portal and other school technology. I also hold certificates in cybersecurity for teachers and computer packages.</p>
+      
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="do">
+    <div class="wrap">
+      <h2 id="do" style="margin-bottom:2rem">What I teach and coach</h2>
+      <div class="rows">
+        <div class="row"><h3>Biology and Agriculture</h3><p>Lesson plans, teaching materials, assignments and assessments that help learners understand living things and farming, and apply both to real life.</p></div>
+        <div class="row"><h3>Computer Studies and ICT</h3><p>Building computer literacy and digital skills, and bringing ICT into everyday lessons, from record keeping on Zeraki to the CBA portal.</p></div>
+        <div class="row"><h3>Handball and volleyball</h3><p>Coaching school teams and supporting extracurricular activities, so learners practise teamwork, discipline, leadership and sportsmanship.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap split">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Teacher, Luora Secondary School</h3>
+          <p class="when">2025 to 2026</p>
+          <ul>
+            <li>Teach Biology, Agriculture, Computer Studies and ICT.</li>
+            <li>Prepare lesson plans, teaching materials, assignments and assessments.</li>
+            <li>Integrate ICT into teaching and learning using Zeraki, the CBA portal and other platforms.</li>
+            <li>Support learners in building computer literacy and digital skills.</li>
+            <li>Coach handball and support school sports activities.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Teaching practice, Pala Secondary School</h3>
+          <p class="when">2024</p>
+          <ul>
+            <li>Prepared lesson plans and teaching materials, delivered lessons and assessed learners’ progress.</li>
+            <li>Practised classroom management and learner engagement.</li>
+            <li>Applied the teaching methods learned in university training to a real classroom.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="alt edu" aria-labelledby="edu">
+    <div class="wrap split">
+      <h2 id="edu">Education</h2>
+      <dl>
+        <div class="skill"><dt>2021 to 2025</dt><dd><b>Tom Mboya University</b><br>Bachelor of Education Science with IT (Biology and Agriculture). Graduated 2025.</dd></div>
+        <div class="skill"><dt>2017 to 2020</dt><dd><b>Kisuluni Secondary School</b><br>Secondary education</dd></div>
+        <div class="skill"><dt>2008 to 2015</dt><dd><b>Kisuluni Primary School</b><br>Primary education</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap split">
+      <h2>Skills and certificates</h2>
+      <div>
+        <dl>
+          <div class="skill"><dt>Programming</dt><dd>Python</dd></div>
+          <div class="skill"><dt>Web development</dt><dd>HTML and CSS for building and styling web pages</dd></div>
+          <div class="skill"><dt>Educational technology</dt><dd>Zeraki, the CBA portal and other digital learning platforms</dd></div>
+          <div class="skill"><dt>Computer applications</dt><dd>Office applications and computer packages</dd></div>
+          <div class="skill"><dt>Cybersecurity</dt><dd>Awareness and safe digital practices</dd></div>
+          <div class="skill"><dt>Languages</dt><dd>English and Kiswahili</dd></div>
+        </dl>
+        <div class="cert" aria-label="Certificates">
+          <span>Cybersecurity for Teachers</span>
+          <span>Computer Packages</span>
+          <span>Volleyball Coaching</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Need a teacher who brings ICT into the classroom?</h2>
+      <p style="margin-top:1rem">I am open to teaching roles in Biology, Agriculture, Computer Studies and ICT, and to coaching roles in school sports.</p>
+      <div class="btns" id="contact-btns"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Spenza Machani. Based in Kenya.</div>
+</footer>
+
+<script>
+// Edit these three values to update the site. Leave a value empty to hide it.
+var SITE = {
+  photo: "SPENCER.jpeg",   // paste your photo here as a data: link, or a file name such as "spenza.jpg"
+  email: "spenzakebe@gmail.com",   // for example "name@example.com"
+  phone: "0791059545"    // for example "+254 7XX XXX XXX"
+};
+(function(){
+  var img = document.getElementById("photo"), ini = document.getElementById("initials");
+  if (SITE.photo) { img.src = SITE.photo; img.hidden = false; ini.hidden = true; }
+  var box = document.getElementById("contact-btns");
+  function add(label, href, primary){
+    var a = document.createElement("a");
+    a.className = "btn" + (primary ? " primary" : "");
+    a.href = href; a.textContent = label; box.appendChild(a);
+  }
+  if (SITE.email) add("Email me", "mailto:" + SITE.email, true);
+  if (SITE.phone) add("Call " + SITE.phone, "tel:" + SITE.phone.replace(/[^+\d]/g, ""), !SITE.email);
+  document.getElementById("yr").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
